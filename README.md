@@ -1,5 +1,7 @@
 # Prerequisites
 
+
+
 For using Github Codespaces, no prerequisites are mandatory.
 Follow the [./PREREQUISITES.md](./PREREQUISITES.md) instructions to configure a local virtual machine with Ubuntu, Docker, IntelliJ.
 
@@ -69,3 +71,4 @@ NOTE: for a live demo, please check out [this youtube video](https://youtu.be/-9
   * http://localhost:8090
   * default credentials: username `unibuc`, password `adobe`
   * database `test` contains application entities
+
